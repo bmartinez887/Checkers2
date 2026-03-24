@@ -1,0 +1,15 @@
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/bin/Debug/net10.0/checkers2
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/bin/Debug/net10.0/checkers2.deps.json
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/bin/Debug/net10.0/checkers2.runtimeconfig.json
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/bin/Debug/net10.0/checkers2.dll
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/bin/Debug/net10.0/checkers2.pdb
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/checkers2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/checkers2.AssemblyInfoInputs.cache
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/checkers2.AssemblyInfo.cs
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/checkers2.csproj.CoreCompileInputs.cache
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/checkers2.sourcelink.json
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/checkers2.dll
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/refint/checkers2.dll
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/checkers2.pdb
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/checkers2.genruntimeconfig.cache
+/Users/brisamartinez/Tec. de Simulacion/Checkers2/Checkers2/checkers2/obj/Debug/net10.0/ref/checkers2.dll
